@@ -1,5 +1,11 @@
 # PACEMAKER
 
+<!-- CDL branding -->
+<p><a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="branding/cdl-mark.svg" width="40" height="40" alt="Circuit Drift Labs"></a></p>
+
+**[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/)** · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL-BRANDING.md)
+<!-- /CDL branding -->
+
 **The band sets the tempo. The machine keeps up.**
 
 Pacemaker listens to a live drummer (kick and snare mics, overheads, e-drum
